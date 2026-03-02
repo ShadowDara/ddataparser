@@ -28,7 +28,7 @@ void makeBenchmarkArrayParser(int keyCount, int valuesPerKey)
 	// 🔹 Zeit messen
 	auto start = std::chrono::high_resolution_clock::now();
 
-	auto result = arrayparser::parse(input);
+	auto result = ddataparser::parse(input);
 
 	auto end = std::chrono::high_resolution_clock::now();
 	std::chrono::duration<double> elapsed = end - start;
@@ -56,7 +56,7 @@ int main()
 
 	std::cout << text << std::endl;
 
-	auto result = arrayparser::parse(text);
+	auto result = ddataparser::parse(text);
 
 	std::cout << "Parsed data:\n";
 
@@ -70,7 +70,7 @@ int main()
 		std::cout << "\n";
 	}
 
-	auto r2 = arrayparser::writedata(result);
+	auto r2 = ddataparser::writedata(result);
 
 	std::cout << "\nReconstructed input:\n" << r2 << std::endl;
 
