@@ -70,6 +70,10 @@ int main()
 		std::cout << "\n";
 	}
 
+	auto r2 = arrayparser::writedata(result);
+
+	std::cout << "\nReconstructed input:\n" << r2 << std::endl;
+
 	std::cout << "\n\n--- Benchmarking ---\n\n";
 
 	makeBenchmarkArrayParser(1, 100);
