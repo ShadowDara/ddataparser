@@ -6,7 +6,7 @@
 #include <string>
 #include <sstream>
 
-#include <arrayparser/arrayparser.hpp>
+#include <ddataparser/ddataparser.hpp>
 
 
 void makeBenchmarkArrayParser(int keyCount, int valuesPerKey)

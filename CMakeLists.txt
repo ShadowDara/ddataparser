@@ -11,7 +11,7 @@ endif()
 
 project ("ArrayParserDemo")
 
-add_subdirectory("arrayparser")
+add_subdirectory("ddataparser")
 
 # Fügen Sie der ausführbaren Datei dieses Projekts eine Quelle hinzu.
 add_executable (ArrayParserDemo "ArrayParser.cpp")
@@ -20,5 +20,5 @@ if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET ArrayParserDemo PROPERTY CXX_STANDARD 20)
 endif()
 
-target_link_libraries(ArrayParserDemo PRIVATE arrayparser)
+target_link_libraries(ArrayParserDemo PRIVATE ddataparser)
 # TODO: Fügen Sie bei Bedarf Tests hinzu, und installieren Sie Ziele.

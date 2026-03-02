@@ -31,7 +31,7 @@
 #include <string_view>
 
 
-namespace arrayparser
+namespace ddataparser
 {
 	// Parses the given input string and returns a map of strings to vectors of strings.
 	std::unordered_map<std::string, std::vector<std::string>>

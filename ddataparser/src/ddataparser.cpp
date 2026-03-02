@@ -1,9 +1,9 @@
-#include "arrayparser/arrayparser.hpp"
+#include "ddataparser/ddataparser.hpp"
 
 
 // Parses the given input string and returns a map of strings to vectors of strings.
 std::unordered_map<std::string, std::vector<std::string>>
-arrayparser::parse(const std::string& input)
+ddataparser::parse(const std::string& input)
 {
 	std::stringstream ss(input);
 	std::string line;
@@ -63,7 +63,7 @@ arrayparser::parse(const std::string& input)
 
 
 // Writes the given data to a string in the same format as the input.
-std::string arrayparser::writedata(
+std::string ddataparser::writedata(
 	const std::unordered_map<std::string,
 	std::vector<std::string>>& data
 )
