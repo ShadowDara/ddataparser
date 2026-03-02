@@ -4,6 +4,27 @@ a data parser for a List of data, which can be
 used to parse data from a List of data, and
 return a List of data.
 
+## Data
+
+```
+samu:
+	füße
+	haare
+	wasser
+Edwina:
+	geld
+	handys
+	planzen
+```
+
+This will be parsed to a List of data,
+which can be used to access the
+data in a structured way.
+
+```c++
+std::unordered_map<std::string, std::vector<std::string>>
+```
+
 ## Usage with CMake
 
 add to your CMakeLists.txt
