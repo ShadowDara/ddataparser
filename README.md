@@ -21,7 +21,7 @@ This will be parsed to a List of data,
 which can be used to access the
 data in a structured way.
 
-```c++
+```cpp
 std::unordered_map<std::string, std::vector<std::string>>
 ```
 

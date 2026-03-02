@@ -60,3 +60,22 @@ arrayparser::parse(const std::string& input)
 
 	return result;
 }
+
+
+// Writes the given data to a string in the same format as the input.
+std::string arrayparser::writedata(
+	const std::unordered_map<std::string,
+	std::vector<std::string>>& data
+)
+{
+	std::stringstream ss;
+	for (const auto& [key, values] : data)
+	{
+		ss << key << ":\n";
+		for (const auto& value : values)
+		{
+			ss << "    " << value << "\n";
+		}
+	}
+	return ss.str();
+}

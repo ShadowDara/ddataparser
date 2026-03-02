@@ -36,4 +36,9 @@ namespace arrayparser
 	// Parses the given input string and returns a map of strings to vectors of strings.
 	std::unordered_map<std::string, std::vector<std::string>>
 		parse(const std::string& input);
+
+	// Writes the given data to a string in the same format as the input.
+	std::string writedata(
+		const std::unordered_map<std::string, std::vector<std::string>>& data
+	);
 }
